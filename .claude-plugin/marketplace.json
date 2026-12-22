@@ -1,0 +1,5 @@
+{
+  "name": "claude-blue-theme",
+  "owner": { "name": "Henry-cmd325" },
+  "plugins": [{ "name": "blue-theme", "source": "./" }]
+}
