@@ -1,6 +1,6 @@
 # claude-blue-theme
 
-A dark-blue color theme for Claude Code sessions in the Claude desktop app, with light and dark modes.
+A dark blue space theme for Claude Code sessions in the Claude desktop app: the Milky Way, a white dwarf on the horizon, styled messages and optional sounds. Dark mode only.
 
 ## Install
 
@@ -12,8 +12,8 @@ In a terminal:
 claude plugin install blue-theme --marketplace Henry-cmd325/claude-blue-theme
 ```
 
-The colors show in the desktop and mobile apps, not in the terminal.
+The theme shows in the desktop and mobile apps, not in the terminal. Press the speaker in the session title bar to hear the sounds.
 
-## Change the colors
+## Change the look
 
-Edit the hex values in `hooks/register.ts`.
+Edit the colors and the scene in `hooks/register.tsx`.
